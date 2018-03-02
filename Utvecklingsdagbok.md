@@ -1,3 +1,16 @@
+## 02/03/18
+# Vad har du gjort
+Jag har ändrat hela strukturen lagt till färger och har dessutom börjat lägga till olika ikoner.
+
+# Vad gick bra
+Jag fick strukturen att funka så jag kan faktiskt placera saker där jag vill ha dem.
+
+# Vad gick dåligt.
+Till en början funkade det inte att ändra strukturen. Var också svårt att lägga in ikonerna så ödslade massa tid på det.
+
+# Vad ska du göra nästa gång
+Vi får inte arbeta mer på lektion men kommer försöka finslipa på uppgiften innan innlämning
+
 ## 02/02/18
 # Vad har du gjort 
 Jag har försökt fortsätta med arbetet men arbetat i spridda skurar och därmed inte fokuserat på en speciell sak.
