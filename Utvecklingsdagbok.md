@@ -1,3 +1,17 @@
+##16/03/18
+# Vad har du gjort
+Jag har tittat igenom ett antal photoshopfilmer samt försökt implementera stasis med lyckat resultat.
+
+# Vad gick bra
+Jag lyckades med stasis och ska nu bara fortsätta göra lite ändringar på den nya sidan.
+
+# Vad gick dåligt. 
+Arbetade mycket segt så fick inte så mycket gjort.
+
+#Till nästa gång.
+Fortsätta på min nya sida och använda photoshop för att göra en bild
+
+
 ## 02/03/18
 # Vad har du gjort
 Jag har ändrat hela strukturen lagt till färger och har dessutom börjat lägga till olika ikoner.
