@@ -1,3 +1,17 @@
+##23/03/18
+# Vad har du gjort?
+Jag har idag lyckas lägga in en bild på en ny sida med hjälp av stasis samt Photoshopat denna.
+
+# Vad gick bra?
+Photshopen och stasisen gick som planerat.
+
+# Vad gick dåligt?
+När jag väl lagt in bilden har jag inte lyckats byta plats på den och den är därför lika stor som tidigare flagga.
+
+# Vad ska du göra till nästa gång
+Jag ska försöka göra bilden större och flytta på den samt spela in filmen.
+
+
 ##16/03/18
 # Vad har du gjort
 Jag har tittat igenom ett antal photoshopfilmer samt försökt implementera stasis med lyckat resultat.
